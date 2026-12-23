@@ -311,6 +311,167 @@ body.dragging #preview{pointer-events:none}
 .tool-btn.active{background:#302b4d;border-color:#7664c9;color:#b7a9ff}
 .tool-btn svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
 .tool-divider{width:1px;height:23px;background:#383943;margin:0 5px}
+/* ===== Unity Editor look ===== */
+:root{--u-bg:#282828;--u-panel:#313131;--u-dark:#232323;--u-line:#1a1a1a;--u-text:#c8c8c8;--u-sel:#2c5d87;--u-hover:#3e3e3e;--u-accent:#4d8fcc}
+body{background:var(--u-bg);color:var(--u-text);font-family:"Segoe UI",Arial,sans-serif;font-size:12px}
+.menubar{background:#3c3c3c;border-bottom:1px solid var(--u-line);height:30px}
+.brand{background:none;-webkit-text-fill-color:initial;color:#e0e0e0;letter-spacing:.4px}
+.brand span{-webkit-text-fill-color:initial;color:var(--u-accent)}
+.codeco-brand{color:#e0e0e0}
+.mbtn{color:#dcdcdc;border-radius:3px}
+.mbtn:hover{background:#4a4a4a}
+.mbtn.run{background:#3e6f9c;box-shadow:none}
+.mbtn.run:hover{background:#4a84b8}
+.activity{background:#2b2b2b;border-right:1px solid var(--u-line)}
+.act.active::before{background:var(--u-accent)}
+.sidebar,.right-col{background:var(--u-panel)}
+.sidebar{border-right:1px solid var(--u-line)}
+.right-col{border-left:1px solid var(--u-line)}
+.side-head{background:#2d2d2d;color:#bdbdbd;letter-spacing:.2px;text-transform:none;font-size:12px;font-weight:600;border-bottom:1px solid var(--u-line);height:26px}
+.row{border-radius:0;margin:0;padding-left:14px;height:20px;font-size:12px}
+.row:hover{background:var(--u-hover)}
+.row.sel{background:var(--u-sel);box-shadow:none}
+.tree-head{color:#9a9a9a;font-size:11px;font-weight:600}
+.tabs{background:#2b2b2b;border-bottom:1px solid var(--u-line)}
+.tab{background:#2d2d2d;color:#a8a8a8;font-size:12px}
+.tab.active{background:#1f1f1f;color:#fff;border-top:1px solid var(--u-accent)}
+.crumbs{background:#1f1f1f;color:#8a8a8a;border-bottom:1px solid var(--u-line)}
+.editor-area{background:#1f1f1f}
+.igroup{background:#2c2c2c;border:1px solid #3a3a3a;border-radius:3px;padding:0 0 8px;margin:8px 0}
+.ghead{background:#383838;margin:0 0 6px;padding:5px 8px;color:#e0e0e0;font-size:11px;font-weight:600;text-transform:none;letter-spacing:0;border-bottom:1px solid #2a2a2a}
+.igroup > .prow{padding:0 8px}
+.prow{color:#c8c8c8;min-height:22px;font-size:12px}
+.prow input[type=number]{background:#1f1f1f;border:1px solid #444;border-radius:2px}
+.prow input[type=number]:focus{box-shadow:0 0 0 1px var(--u-accent)}
+.insp-body{background:#2c2c2c}
+.iname{font-size:14px;font-weight:600;color:#f0f0f0}
+.itype{background:#3a3a3a;color:#bcd6ef;border-radius:2px;font-size:11px}
+.vp{background:#1f1f1f;padding:0}
+#preview{border-radius:0;box-shadow:none}
+.side-head .seg{background:#1f1f1f;border-color:#444;border-radius:3px}
+.seg button.on{background:var(--u-accent)}
+.live{background:#3a3a3a;color:#bdbdbd;border-radius:2px}
+.live.on{background:rgba(88,166,88,.2);color:#9fd49f}
+.statusbar{background:#2a2a2a;color:#bdbdbd;border-top:1px solid var(--u-line)}
+.panel{background:#262626}
+.panel-head{background:#2d2d2d;color:#bdbdbd;text-transform:none;font-size:12px;font-weight:600}
+.ibtn{background:#3a3a3a;color:#d6d6d6;border-radius:2px}
+.ibtn.on,.ibtn:hover{background:var(--u-sel);color:#fff}
+.scene-tools{background:#2d2d2d;border-bottom:1px solid var(--u-line)}
+.tool-btn{color:#c8c8c8}
+.tool-btn:hover{background:#3e3e3e}
+.tool-btn.active{background:var(--u-sel);border-color:#3f7bb0;color:#fff}
+.acard{background:#2c2c2c;border:1px solid #3a3a3a;border-radius:3px}
+.acard:hover{border-color:var(--u-accent)}
+.palette{background:#2a2a2a;border-color:#444}
+.pal-item.sel{background:var(--u-sel)}
+.toast{background:#333;border-color:#4a4a4a;border-radius:3px}
+/* Neon bubble logo */
+.neon-wrap{display:block}
+.neon-svg{width:100%;height:auto;display:block;overflow:visible;animation:neonPulse 3s infinite}
+.neon-bubble{fill:#0a0a1a;stroke:#4af0ff;stroke-width:4;filter:drop-shadow(0 0 12px #4af0ff)}
+.neon-text{font-family:Consolas,"Cascadia Code",monospace;font-size:36px;fill:#4af0ff;text-shadow:0 0 8px #4af0ff}
+.neon-cursor{animation:neonBlink .8s infinite}
+@keyframes neonBlink{0%,50%{opacity:1}50.01%,100%{opacity:0}}
+@keyframes neonPulse{0%,100%{filter:drop-shadow(0 0 6px #4af0ff)}50%{filter:drop-shadow(0 0 18px #4af0ff)}}
+.neon-welcome{width:min(320px,70vw);margin:0 auto 6px}
+.neon-menu{width:auto;margin-left:6px}
+.neon-menu .neon-svg{width:auto;height:26px}
+.neon-menu .neon-text{font-size:36px}
+.neon-menu .neon-svg{animation:none}
+/* Splash */
+.splash{position:fixed;inset:0;z-index:100;display:flex;align-items:center;justify-content:center;background:radial-gradient(ellipse at center,#0f1020,#05050b);transition:opacity .7s;cursor:pointer}
+.splash.hide{opacity:0;pointer-events:none}
+.splash .neon-wrap{width:min(440px,80vw)}
+@media (prefers-reduced-motion:reduce){.neon-svg,.neon-cursor{animation:none}}
+/* ===== Christmas theme ===== */
+:root{--xmas-red:#c8323c;--xmas-green:#1f6b3c;--xmas-gold:#f2c14e;--xmas-bg:#13231a;--xmas-panel:#182b20;--xmas-dark:#0e1a13;--xmas-line:#0a140e}
+body{background:var(--xmas-bg);color:#e9f1ea}
+.menubar{background:linear-gradient(90deg,#5a1c22,#1d4a2e);border-bottom:1px solid var(--xmas-line)}
+.brand{color:var(--xmas-gold)}
+.brand span{color:#ff6b6b}
+.mbtn{color:#fff5e6}
+.mbtn:hover{background:rgba(255,255,255,.12)}
+.mbtn.run{background:linear-gradient(180deg,#2a8a4e,#1f6b3c);box-shadow:0 1px 6px rgba(42,138,78,.4)}
+.mbtn.run:hover{background:linear-gradient(180deg,#34a25c,#23794a)}
+.activity{background:#0f1f16;border-right:1px solid var(--xmas-line)}
+.act{color:#8fb39a}
+.act:hover,.act.active{color:var(--xmas-gold)}
+.act.active::before{background:var(--xmas-gold)}
+.sidebar,.right-col{background:var(--xmas-panel)}
+.sidebar,.right-col{border-color:var(--xmas-line)}
+.side-head{background:#14271b;color:#c9e0cf;border-bottom:1px solid var(--xmas-line)}
+.row:hover{background:#21382a}
+.row.sel{background:linear-gradient(90deg,#1f6b3c,#17532e);box-shadow:inset 2px 0 0 var(--xmas-gold)}
+.tree-head{color:var(--xmas-gold)}
+.tabs{background:#10200f;border-bottom:1px solid var(--xmas-line)}
+.tab{background:#17301e;color:#a9c7b0}
+.tab.active{background:#1a1f1b;color:#fff;border-top:2px solid var(--xmas-red)}
+.crumbs{background:#101d14;color:#9fbda7}
+.editor-area{background:#101a14}
+.igroup{background:#1e3526;border-color:#2c4a36}
+.ghead{background:#2a4a35;color:var(--xmas-gold);border-bottom:1px solid #1d3426}
+.iname{color:#fff}
+.itype{background:#2a4a35;color:#ffd9a0}
+.insp-body{background:var(--xmas-panel)}
+.prow input[type=number]{background:#10200f;border-color:#2c4a36}
+.prow input[type=number]:focus{box-shadow:0 0 0 1px var(--xmas-gold)}
+.seg button.on{background:var(--xmas-red)}
+.live.on{background:rgba(242,193,78,.18);color:var(--xmas-gold)}
+.live.on .pip{background:var(--xmas-gold)}
+.ibtn{background:#2a4a35}
+.ibtn.on,.ibtn:hover{background:var(--xmas-red);color:#fff}
+.tool-btn.active{background:var(--xmas-green);border-color:var(--xmas-gold);color:#fff}
+.scene-tools{background:#10200f;border-bottom:1px solid var(--xmas-line)}
+.statusbar{background:linear-gradient(90deg,#8b1e26,#1f6b3c);color:#fff5e6;border-top:1px solid var(--xmas-line)}
+.acard{background:#1e3526;border-color:#2c4a36}
+.acard:hover{border-color:var(--xmas-gold)}
+.kind-3d{background:rgba(31,107,60,.4);color:#b8f0c8}
+.kind-2d{background:rgba(200,50,60,.3);color:#ffc2c2}
+.aprev-2d,.aprev{background-color:#14261b}
+.toast{background:#1e3526;border-color:var(--xmas-gold);border-left:3px solid var(--xmas-gold);color:#fff5e6}
+.toast.error{border-left-color:var(--xmas-red)}
+.toast.ok{border-left-color:#3fb36b}
+.palette{background:#14271b;border-color:#2c4a36}
+.pal-item.sel{background:var(--xmas-green)}
+.neon-bubble{fill:#0d1a12;stroke:var(--xmas-gold);filter:drop-shadow(0 0 12px var(--xmas-gold))}
+.neon-text{fill:var(--xmas-gold);text-shadow:0 0 8px var(--xmas-gold)}
+@keyframes neonPulse{0%,100%{filter:drop-shadow(0 0 6px var(--xmas-gold))}50%{filter:drop-shadow(0 0 18px #ff6b6b)}}
+.splash{background:radial-gradient(ellipse at center,#1f5a34,#0c1a12 70%)}
+.welcome{background:radial-gradient(ellipse at top,#2b4a36 0%,#13231a 62%)}
+.wcard{background:#1e3526;border-color:#2c4a36}
+.wcard:hover{border-color:var(--xmas-gold);background:#26432f}
+.wcard b{color:#fff5e6}
+.wcard span{color:#9fbda7}
+.wlogo{color:var(--xmas-gold)}
+/* Snowfall: CSS only */
+.xmas-snow{position:fixed;inset:0;pointer-events:none;z-index:40;
+  background-image:radial-gradient(2px 2px at 20px 30px,#fff,transparent),radial-gradient(3px 3px at 90px 120px,#fff,transparent),radial-gradient(2px 2px at 150px 60px,#f7f7f7,transparent),radial-gradient(2.5px 2.5px at 60px 170px,#fff,transparent),radial-gradient(1.5px 1.5px at 130px 10px,#fff,transparent);
+  background-size:200px 200px;opacity:.7;animation:xmasSnow 14s linear infinite}
+@keyframes xmasSnow{from{background-position:0 0}to{background-position:0 400px}}
+@media (prefers-reduced-motion:reduce){.xmas-snow{animation:none}}
+/* Christmas badge */
+.badge-card .bubble{fill:#0a0a1a;stroke:#ff2e2e;stroke-width:4;filter:drop-shadow(0 0 12px #ff2e2e)}
+.badge-card .char{font-family:"Segoe UI",sans-serif;font-size:80px;font-weight:900;fill:url(#candy-pattern);filter:drop-shadow(0 0 8px #fff)}
+.badge-card .hat-red{fill:#ff2e2e;filter:drop-shadow(0 0 6px #ff2e2e)}
+.badge-card .hat-band{fill:#ffffff}
+.badge-card .hat-puff{fill:#ffffff;filter:drop-shadow(0 0 6px #fff)}
+.badge-preview{display:flex;justify-content:center;margin:8px 0}
+.badge-svg{width:120px;height:120px;overflow:visible;animation:badgePulse 2.5s infinite}
+.badge-input{width:64px;text-align:center;font-size:16px;background:#1f2b22;border:1px solid #2c4a36;color:#fff;border-radius:3px;padding:4px}
+@keyframes badgePulse{0%,100%{filter:drop-shadow(0 0 6px #fff)}50%{filter:drop-shadow(0 0 18px #ff2e2e)}}
+@media (prefers-reduced-motion:reduce){.badge-svg{animation:none}}
+/* Christmas character */
+.xm-char{font-family:"Segoe UI",Arial,sans-serif;font-size:24px;font-weight:900;fill:#fff;stroke:#0b1a12;stroke-width:5px;paint-order:stroke;}
+.badge-label{text-align:center;font-size:11px;color:#9fbda7;margin-bottom:4px}
+.badge-card .badge-input{width:64px}
+/* Viewport tools and explorer search */
+.fps{font:11px Consolas,monospace;color:#9fbda7;margin-left:auto;margin-right:6px}
+.vbtn{width:24px;height:24px;display:flex;align-items:center;justify-content:center;border-radius:4px;color:#bdbdbd;margin-right:6px}
+.vbtn:hover{background:#3e3e3e;color:#fff}
+.vbtn .ui-icon{width:14px;height:14px}
+.ex-search{margin:6px 8px;padding:5px 8px;background:#1f1f1f;border:1px solid #444;border-radius:3px;color:#ddd;font-family:inherit;font-size:12px;outline:none}
+.ex-search:focus{border-color:#4d8fcc}
 </style>
 </head>
 <body>
@@ -333,21 +494,7 @@ body.dragging #preview{pointer-events:none}
 
 <header class="menubar">
   <div class="left">
-    <div class="codeco-brand menu-brand" title="CodeCo"><svg class="codeco-logo" viewBox="0 0 190 48" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="CodeCo">
-  <g transform="translate(12 0)"><g class="codeco-mark">
-    <path d="M25 12 L9 24 L25 36" fill="none" stroke="#927CFF" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
-    <path d="M34 9 L26 39" fill="none" stroke="#927CFF" stroke-width="4" stroke-linecap="round"/>
-    <path d="M37 12 L53 24 L37 36" fill="none" stroke="#927CFF" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
-  </g></g>
-  <g fill="#F5F5F7">
-    <path d="M75 13 C69 13 66 17 66 24 C66 31 69 35 75 35 C79 35 82 33 84 30 L79 27 C78 29 77 30 75 30 C72 30 71 28 71 24 C71 20 72 18 75 18 C77 18 78 19 79 21 L84 18 C82 15 79 13 75 13Z"/>
-    <path d="M96 18 C91 18 88 21 88 27 C88 33 91 36 96 36 C101 36 104 33 104 27 C104 21 101 18 96 18ZM96 23 C98 23 99 24 99 27 C99 30 98 31 96 31 C94 31 93 30 93 27 C93 24 94 23 96 23Z"/>
-    <path d="M116 12 H121 V35 H116 V33 C115 35 113 36 110 36 C105 36 102 32 102 27 C102 21 105 18 110 18 C113 18 115 19 116 21Z M112 23 C109 23 108 24 108 27 C108 30 109 31 112 31 C115 31 116 29 116 27 C116 24 115 23 112 23Z"/>
-    <path d="M132 18 C126 18 123 22 123 27 C123 33 127 36 133 36 C136 36 139 35 141 33 L138 29 C137 30 135 31 133 31 C130 31 129 30 128 28 H142 V26 C142 21 138 18 132 18ZM132 22 C134 22 136 23 136 25 H128 C129 23 130 22 132 22Z"/>
-    <path d="M155 13 C149 13 146 17 146 24 C146 31 149 35 155 35 C159 35 162 33 164 30 L159 27 C158 29 157 30 155 30 C152 30 151 28 151 24 C151 20 152 18 155 18 C157 18 158 19 159 21 L164 18 C162 15 159 13 155 13Z"/>
-    <path d="M176 18 C171 18 168 21 168 27 C168 33 171 36 176 36 C181 36 184 33 184 27 C184 21 181 18 176 18ZM176 23 C178 23 179 24 179 27 C179 30 178 31 176 31 C174 31 173 30 173 27 C173 24 174 23 176 23Z"/>
-  </g>
-</svg></div>
+    <div class="neon-wrap neon-menu"><svg class="neon-svg" viewBox="0 0 300 100" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="CodeCo"><rect x="10" y="10" width="280" height="80" rx="25" class="neon-bubble"/><text x="40" y="65" class="neon-text"><tspan class="neon-typed">CodeCo &lt;/&gt;</tspan><tspan class="neon-cursor">|</tspan></text></svg></div>
     <input id="projectName" class="proj" value="My 3D Game" spellcheck="false" title="Project name">
   </div>
   <div class="right">
@@ -381,6 +528,7 @@ body.dragging #preview{pointer-events:none}
 
   <aside class="sidebar">
     <div class="side-head"><span id="sideTitle">Explorer</span><span id="sideActions"></span></div>
+    <input class="ex-search" id="exSearch" placeholder="Search files" hidden>
     <div class="side-body" id="sideBody"></div>
   </aside>
 
@@ -390,21 +538,7 @@ body.dragging #preview{pointer-events:none}
       <div class="crumbs" id="crumbs"></div>
       <div id="editor"></div>
       <div class="welcome" id="welcome">
-        <div class="codeco-brand welcome-brand"><svg class="codeco-logo" viewBox="0 0 190 48" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="CodeCo">
-  <g transform="translate(12 0)"><g class="codeco-mark">
-    <path d="M25 12 L9 24 L25 36" fill="none" stroke="#927CFF" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
-    <path d="M34 9 L26 39" fill="none" stroke="#927CFF" stroke-width="4" stroke-linecap="round"/>
-    <path d="M37 12 L53 24 L37 36" fill="none" stroke="#927CFF" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
-  </g></g>
-  <g fill="#F5F5F7">
-    <path d="M75 13 C69 13 66 17 66 24 C66 31 69 35 75 35 C79 35 82 33 84 30 L79 27 C78 29 77 30 75 30 C72 30 71 28 71 24 C71 20 72 18 75 18 C77 18 78 19 79 21 L84 18 C82 15 79 13 75 13Z"/>
-    <path d="M96 18 C91 18 88 21 88 27 C88 33 91 36 96 36 C101 36 104 33 104 27 C104 21 101 18 96 18ZM96 23 C98 23 99 24 99 27 C99 30 98 31 96 31 C94 31 93 30 93 27 C93 24 94 23 96 23Z"/>
-    <path d="M116 12 H121 V35 H116 V33 C115 35 113 36 110 36 C105 36 102 32 102 27 C102 21 105 18 110 18 C113 18 115 19 116 21Z M112 23 C109 23 108 24 108 27 C108 30 109 31 112 31 C115 31 116 29 116 27 C116 24 115 23 112 23Z"/>
-    <path d="M132 18 C126 18 123 22 123 27 C123 33 127 36 133 36 C136 36 139 35 141 33 L138 29 C137 30 135 31 133 31 C130 31 129 30 128 28 H142 V26 C142 21 138 18 132 18ZM132 22 C134 22 136 23 136 25 H128 C129 23 130 22 132 22Z"/>
-    <path d="M155 13 C149 13 146 17 146 24 C146 31 149 35 155 35 C159 35 162 33 164 30 L159 27 C158 29 157 30 155 30 C152 30 151 28 151 24 C151 20 152 18 155 18 C157 18 158 19 159 21 L164 18 C162 15 159 13 155 13Z"/>
-    <path d="M176 18 C171 18 168 21 168 27 C168 33 171 36 176 36 C181 36 184 33 184 27 C184 21 181 18 176 18ZM176 23 C178 23 179 24 179 27 C179 30 178 31 176 31 C174 31 173 30 173 27 C173 24 174 23 176 23Z"/>
-  </g>
-</svg></div>
+        <div class="neon-wrap neon-welcome"><svg class="neon-svg" viewBox="0 0 300 100" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="CodeCo"><rect x="10" y="10" width="280" height="80" rx="25" class="neon-bubble"/><text x="40" y="65" class="neon-text"><tspan class="neon-typed">CodeCo &lt;/&gt;</tspan><tspan class="neon-cursor">|</tspan></text></svg></div>
         <div class="wsub">Build 3D and 2D games in the browser. Pick a starting point.</div>
         <div class="wgrid">
           <button class="wcard" id="wRun"><b><svg class="ic" viewBox="0 0 24 24"><path d="M7 5l12 7-12 7z" fill="currentColor"/></svg>Run the 3D starter</b><span>Orbit camera, WASD player, live inspector</span></button>
@@ -426,8 +560,8 @@ body.dragging #preview{pointer-events:none}
 
   <section class="right-col">
     <div class="vp">
-      <div class="side-head"><span>Viewport</span><div class="seg" id="modeSeg"><button data-mode="3d" class="on">3D</button><button data-mode="2d">2D</button></div><span class="live" id="liveDot"><i class="pip"></i>stopped</span></div>
-      <iframe id="preview" title="Game preview" sandbox="allow-scripts allow-pointer-lock"></iframe>
+      <div class="side-head"><span>Viewport</span><div class="seg" id="modeSeg"><button data-mode="3d" class="on">3D</button><button data-mode="2d">2D</button></div><span class="fps" id="fps"></span><button class="vbtn" id="btnFull" title="Fullscreen" type="button"><svg class="ui-icon" viewBox="0 0 24 24"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg></button><span class="live" id="liveDot"><i class="pip"></i>stopped</span></div>
+      <iframe id="preview" title="Game preview" allow="fullscreen" allowfullscreen sandbox="allow-scripts allow-pointer-lock"></iframe>
     </div>
     <div class="insp">
       <div class="side-head"><span>Inspector</span></div>
@@ -454,6 +588,8 @@ body.dragging #preview{pointer-events:none}
   </div>
 </div>
 
+<div class="splash" id="splash" title="Click to skip"><div class="neon-wrap neon-splash"><svg class="neon-svg" viewBox="0 0 300 100" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="CodeCo"><rect x="10" y="10" width="280" height="80" rx="25" class="neon-bubble"/><text x="40" y="65" class="neon-text"><tspan class="neon-typed"></tspan><tspan class="neon-cursor">|</tspan></text></svg></div></div>
+<div class="xmas-snow" aria-hidden="true"></div>
 <div class="toasts" id="toasts"></div>
 
 <!-- Monaco editor (the engine behind VS Code / vscode.dev) -->
@@ -471,7 +607,8 @@ const IMPORT_MAP = { imports: {
   "three/addons/": `${CDN_THREE}/examples/jsm/`
 }};
 const MONACO_BASE = "https://cdn.jsdelivr.net/npm/monaco-editor@0.52.2/min";
-const ESSENTIAL = ["index.html", "style.css", "game.js", "game2d.js"];
+// Files the app used to protect. Now empty, so any file or folder can be deleted.
+const ESSENTIAL = [];
 const LANG = { html:"html", htm:"html", css:"css", js:"javascript", mjs:"javascript", json:"json", md:"markdown", ts:"typescript" };
 const FILE_ICON = { html:["H","#e07a5f"], css:["#","#5ba3e8"], js:["JS","#e5c07b"], mjs:["JS","#e5c07b"], json:["{}","#e5c07b"], md:["M","#8b919c"] };
 const PRESETS = {
@@ -533,60 +670,94 @@ const STARTER = {
   text-shadow: 0 1px 3px #000;
 }`,
 
-"game.js": `// CodeCo Studio – starter scene (ES modules, Three.js r160)
+"game.js": `// CodeCo Studio – 3D starter (Three.js r160). Tuned for a moody, product-render look.
 import * as THREE from 'three';
 import { OrbitControls } from 'three/addons/controls/OrbitControls.js';
+import { RoomEnvironment } from 'three/addons/environments/RoomEnvironment.js';
 
 const container = document.getElementById('game');
 
+// Scene, fog and background
 const scene = new THREE.Scene();
-scene.background = new THREE.Color(0x0f1419);
-scene.fog = new THREE.Fog(0x0f1419, 18, 45);
+scene.background = new THREE.Color(0x0d1117);
+scene.fog = new THREE.Fog(0x0d1117, 22, 60);
 
-const camera = new THREE.PerspectiveCamera(60, innerWidth / innerHeight, 0.1, 100);
-camera.position.set(0, 3, 8);
+const camera = new THREE.PerspectiveCamera(42, innerWidth / innerHeight, 0.1, 150);
+camera.position.set(0, 4.2, 9.5);
 
+// Renderer: filmic tone mapping and sRGB output for a cinematic look
 const renderer = new THREE.WebGLRenderer({ antialias: true });
 renderer.setPixelRatio(Math.min(devicePixelRatio, 2));
 renderer.setSize(innerWidth, innerHeight);
+renderer.outputColorSpace = THREE.SRGBColorSpace;
+renderer.toneMapping = THREE.ACESFilmicToneMapping;
+renderer.toneMappingExposure = 1.05;
 renderer.shadowMap.enabled = true;
 renderer.shadowMap.type = THREE.PCFSoftShadowMap;
 container.appendChild(renderer.domElement);
 
+// Soft studio reflections for metals and glossy surfaces
+const pmrem = new THREE.PMREMGenerator(renderer);
+scene.environment = pmrem.fromScene(new RoomEnvironment(), 0.04).texture;
+
 const controls = new OrbitControls(camera, renderer.domElement);
 controls.enableDamping = true;
-controls.dampingFactor = 0.08;
-controls.maxPolarAngle = Math.PI * 0.48;
+controls.dampingFactor = 0.07;
+controls.maxPolarAngle = Math.PI * 0.47;
 controls.minDistance = 3;
-controls.maxDistance = 25;
+controls.maxDistance = 22;
 controls.target.set(0, 0.8, 0);
 
-// Lights
-scene.add(new THREE.HemisphereLight(0x88aacc, 0x223344, 0.55));
-const sun = new THREE.DirectionalLight(0xffffff, 1.35);
-sun.name = 'Sun';
-sun.position.set(5, 8, 4);
-sun.castShadow = true;
-sun.shadow.mapSize.set(1024, 1024);
-Object.assign(sun.shadow.camera, { near: 0.5, far: 30, left: -10, right: 10, top: 10, bottom: -10 });
-sun.shadow.camera.updateProjectionMatrix();
-scene.add(sun);
+// Lights: cool sky fill, warm key with soft shadows, cool rim from behind
+scene.add(new THREE.HemisphereLight(0x9fb8d8, 0x1a1410, 0.6));
 
-// Ground + grid
+const key = new THREE.DirectionalLight(0xfff4e6, 2.2);
+key.name = 'Sun';
+key.position.set(6, 10, 5);
+key.castShadow = true;
+key.shadow.mapSize.set(2048, 2048);
+key.shadow.bias = -0.0004;
+key.shadow.normalBias = 0.02;
+Object.assign(key.shadow.camera, { near: 1, far: 30, left: -9, right: 9, top: 9, bottom: -9 });
+key.shadow.camera.updateProjectionMatrix();
+scene.add(key);
+
+const rim = new THREE.DirectionalLight(0x6ea8ff, 1.2);
+rim.name = 'Rim';
+rim.position.set(-6, 5, -7);
+scene.add(rim);
+
+// Floor: radial gradient texture so the stage glows softly in the middle
+function stageTexture() {
+  const c = document.createElement('canvas');
+  c.width = c.height = 512;
+  const g = c.getContext('2d');
+  const grad = g.createRadialGradient(256, 256, 20, 256, 256, 256);
+  grad.addColorStop(0, '#2a3644');
+  grad.addColorStop(1, '#11161e');
+  g.fillStyle = grad;
+  g.fillRect(0, 0, 512, 512);
+  const t = new THREE.CanvasTexture(c);
+  t.colorSpace = THREE.SRGBColorSpace;
+  return t;
+}
 const ground = new THREE.Mesh(
-  new THREE.PlaneGeometry(40, 40),
-  new THREE.MeshStandardMaterial({ color: 0x1a2330, roughness: 0.9, metalness: 0.05 })
+  new THREE.CircleGeometry(30, 96),
+  new THREE.MeshStandardMaterial({ map: stageTexture(), roughness: 0.92, metalness: 0 })
 );
 ground.name = 'Ground';
 ground.rotation.x = -Math.PI / 2;
 ground.receiveShadow = true;
 scene.add(ground);
 
-const grid = new THREE.GridHelper(40, 40, 0x2a3545, 0x1e2835);
+const grid = new THREE.GridHelper(40, 40, 0x3a4658, 0x1f2836);
 grid.name = 'Grid';
-grid.position.y = 0.01;
+grid.position.y = 0.005;
+grid.material.transparent = true;
+grid.material.opacity = 0.5;
 scene.add(grid);
 
+// Objects
 function mesh(name, geo, mat, x, y, z) {
   const m = new THREE.Mesh(geo, mat);
   m.name = name;
@@ -597,13 +768,20 @@ function mesh(name, geo, mat, x, y, z) {
 }
 
 const cube = mesh('Cube', new THREE.BoxGeometry(1.4, 1.4, 1.4),
-  new THREE.MeshStandardMaterial({ color: 0x4a9de0, roughness: 0.35, metalness: 0.25 }), 2.5, 0.75, -1);
-mesh('Sphere', new THREE.SphereGeometry(0.7, 32, 32),
-  new THREE.MeshStandardMaterial({ color: 0xe07a5f, roughness: 0.25, metalness: 0.55 }), -2.2, 0.7, 0.5);
-const player = mesh('Player', new THREE.BoxGeometry(0.9, 1.2, 0.9),
-  new THREE.MeshStandardMaterial({ color: 0x3daa6d, roughness: 0.4, metalness: 0.15 }), 0, 0.6, 0);
+  new THREE.MeshStandardMaterial({ color: 0x4a9de0, roughness: 0.3, metalness: 0.2 }), 2.5, 0.7, -1);
+// Thin edge lines give the cube a crisp, product-render outline
+cube.add(new THREE.LineSegments(
+  new THREE.EdgesGeometry(cube.geometry),
+  new THREE.LineBasicMaterial({ color: 0xbfe0ff, transparent: true, opacity: 0.35 })
+));
 
-// Input + loop
+mesh('Sphere', new THREE.SphereGeometry(0.7, 64, 48),
+  new THREE.MeshStandardMaterial({ color: 0xe07a5f, roughness: 0.25, metalness: 0.5 }), -2.2, 0.7, 0.5);
+
+const player = mesh('Player', new THREE.CapsuleGeometry(0.35, 0.6, 8, 20),
+  new THREE.MeshStandardMaterial({ color: 0x3daa6d, roughness: 0.4, metalness: 0.1 }), 0, 0.65, 0);
+
+// Input and loop
 const keys = {};
 addEventListener('keydown', e => keys[e.code] = true);
 addEventListener('keyup', e => keys[e.code] = false);
@@ -616,8 +794,8 @@ const up = new THREE.Vector3(0, 1, 0);
 
 renderer.setAnimationLoop(() => {
   const dt = Math.min(clock.getDelta(), 0.05);
-  cube.rotation.x += 0.4 * dt;
-  cube.rotation.y += 0.7 * dt;
+  cube.rotation.x += 0.3 * dt;
+  cube.rotation.y += 0.5 * dt;
 
   let mx = (keys.KeyD || keys.ArrowRight ? 1 : 0) - (keys.KeyA || keys.ArrowLeft ? 1 : 0);
   let mz = (keys.KeyS || keys.ArrowDown ? 1 : 0) - (keys.KeyW || keys.ArrowUp ? 1 : 0);
@@ -629,7 +807,7 @@ renderer.setAnimationLoop(() => {
     right.crossVectors(fwd, up).normalize();
     player.position.addScaledVector(right, mx * SPEED * dt);
     player.position.addScaledVector(fwd, -mz * SPEED * dt);
-    player.position.y = 0.6;
+    player.position.y = 0.65;
   }
 
   controls.update();
@@ -642,7 +820,6 @@ addEventListener('resize', () => {
   renderer.setSize(innerWidth, innerHeight);
 });
 
-// Hand the scene to the CodeCo Studio inspector (no-op outside the Studio)
 window.Studio?.register({ THREE, scene, camera });
 console.log('Scene ready – select objects in the Scene view or click them.');
 `,
@@ -727,13 +904,13 @@ let palItems = [], palIdx = 0;
 function load() {
   let s = null;
   try { s = JSON.parse(localStorage.getItem(KEY) || "null"); } catch (e) {}
-  fs = { ...STARTER, ...((s && s.files) || {}) };
+  fs = s && s.files ? { ...s.files } : { ...STARTER };
   overrides = (s && s.overrides) || {};
   mode = (s && s.mode) || "3d";
   dirs = new Set((s && s.dirs) || []);
   saved = { ...fs };
-  open = ["game.js"];
-  active = "game.js";
+  open = fs["game.js"] ? ["game.js"] : [];
+  active = open[0] || null;
 }
 function writeStorage() {
   try { localStorage.setItem(KEY, JSON.stringify({ files: fs, overrides, mode, dirs: [...dirs] })); return true; }
@@ -893,7 +1070,11 @@ function renderSideActions() {
     f.innerHTML = FOLDER_SVG;
     f.title = "New Folder";
     f.onclick = newFolder;
-    box.append(f, b);
+    const d = el("button", "sbtn");
+    d.innerHTML = TRASH_SVG;
+    d.title = "Delete all files and folders";
+    d.onclick = deleteAllFiles;
+    box.append(f, b, d);
   }
 }
 
@@ -932,10 +1113,16 @@ function renderExplorer() {
       if (dirty(f.path)) r.append(el("span", "dirty"));
       if (!ESSENTIAL.includes(f.path)) r.append(delBtn(() => deleteFile(f.path), "Delete file"));
       r.onclick = () => openFile(f.path);
+      r.ondblclick = () => renameFile(f.path);
       body.append(r);
     });
   };
-  draw(tree, "", 0);
+  if (explorerQuery) {
+    Object.keys(fs).filter(p => p.toLowerCase().includes(explorerQuery)).sort().forEach(p => body.append(searchRow(p)));
+  } else draw(tree, "", 0);
+  if (!Object.keys(fs).length && !dirs.size) {
+    body.append(el("div", "empty", "The project is empty. Use the + button to add a file, or the folder button to add a folder."));
+  }
 }
 
 const CLOSE_SVG = '<svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg>';
@@ -973,8 +1160,9 @@ function renderScene() {
 function setView(v) {
   view = v;
   document.querySelectorAll(".act[data-view]").forEach(b => b.classList.toggle("active", b.dataset.view === v));
-  $("sideTitle").textContent = { explorer: "Explorer", scene: "Scene", assets: "Asset Library" }[v];
+  $("sideTitle").textContent = { explorer: "Project", scene: "Hierarchy", assets: "Asset Store" }[v];
   renderSideActions();
+  $("exSearch").hidden = v !== "explorer";
   if (v === "explorer") renderExplorer();
   else if (v === "scene") renderScene();
   else renderAssets();
@@ -985,7 +1173,7 @@ function setView(v) {
    ===================================================================== */
 // Runs INSIDE the preview iframe. Serialized with toString(), so keep it self-contained.
 function studioBridge() {
-  const S = { scene: null, camera: null, THREE: null, objects: new Map(), selected: null, box: null, last: "" };
+  const S = { scene: null, camera: null, THREE: null, objects: new Map(), selected: null, box: null, last: "", snap: { on: false, step: 0.5 } };
   const send = msg => parent.postMessage(msg, "*");
   const r3 = v => (v === undefined ? null : Math.round(v * 1000) / 1000);
 
@@ -1052,6 +1240,13 @@ function studioBridge() {
   window.addEventListener("message", e => {
     if (e.source !== parent) return;
     const m = e.data || {};
+    if (m.type === "env") {
+      if (S.scene && S.THREE) {
+        S.scene.background = new S.THREE.Color(m.background);
+        if (S.scene.fog) { S.scene.fog.near = m.fogNear; S.scene.fog.far = m.fogFar; S.scene.fog.color.set(m.background); }
+      }
+    }
+    if (m.type === "snap") S.snap = { on: !!m.on, step: +m.step || 0.5 };
     if (m.type === "dup" || m.type === "del") {
       const o = S.objects.get(m.uuid);
       if (o && o.parent && o !== S.scene) {
@@ -1082,6 +1277,41 @@ function studioBridge() {
   // Click-to-select in the viewport (ignores drags so orbiting still works)
   let dx = 0, dy = 0;
   window.addEventListener("pointerdown", e => { dx = e.clientX; dy = e.clientY; });
+  // Drag the selected object across the floor. Capture phase so orbit controls don't also move.
+  let drag = null;
+  const ndc = e => new S.THREE.Vector2(e.clientX / innerWidth * 2 - 1, -(e.clientY / innerHeight) * 2 + 1);
+  window.addEventListener("pointerdown", e => {
+    if (!S.camera || !S.selected || !S.selected.isMesh || !S.THREE) return;
+    const T = S.THREE, ray = new T.Raycaster();
+    ray.setFromCamera(ndc(e), S.camera);
+    if (!ray.intersectObject(S.selected, true).length) return;
+    const plane = new T.Plane(new T.Vector3(0, 1, 0), -S.selected.position.y);
+    const start = ray.ray.intersectPlane(plane, new T.Vector3());
+    if (!start) return;
+    dx = e.clientX; dy = e.clientY;
+    drag = { plane, offset: start.sub(S.selected.position), from: [S.selected.position.x, S.selected.position.z], moved: false };
+    e.stopPropagation();
+  }, true);
+  window.addEventListener("pointermove", e => {
+    if (!drag || !S.selected) return;
+    const T = S.THREE, ray = new T.Raycaster();
+    ray.setFromCamera(ndc(e), S.camera);
+    const hit = ray.ray.intersectPlane(drag.plane, new T.Vector3());
+    if (!hit) return;
+    const p = S.selected.position;
+    p.x = hit.x - drag.offset.x;
+    p.z = hit.z - drag.offset.z;
+    if (S.snap.on) { p.x = Math.round(p.x / S.snap.step) * S.snap.step; p.z = Math.round(p.z / S.snap.step) * S.snap.step; }
+    drag.moved = true;
+  });
+  window.addEventListener("pointerup", e => {
+    if (!drag) return;
+    const d = drag; drag = null;
+    if (d.moved && S.selected) {
+      send({ type: "dragged", uuid: S.selected.uuid, from: d.from, to: [S.selected.position.x, S.selected.position.z] });
+      tick(true);
+    }
+  });
   window.addEventListener("pointerup", e => {
     if (!S.camera || Math.hypot(e.clientX - dx, e.clientY - dy) > 4) return;
     const T = S.THREE;
@@ -1092,7 +1322,13 @@ function studioBridge() {
     updateBox(); tick(true);
   });
 
-  (function loop() { if (S.box) S.box.update(); requestAnimationFrame(loop); })();
+  let frames = 0, lastFps = performance.now();
+  (function loop(now) {
+    if (S.box) S.box.update();
+    frames++;
+    if (now - lastFps >= 1000) { send({ type: "fps", value: frames }); frames = 0; lastFps = now; }
+    requestAnimationFrame(loop);
+  })(performance.now());
   setInterval(() => tick(false), 250);
 
   // Forward logs and errors to the Studio output panel
@@ -1124,11 +1360,11 @@ function buildImportMap() {
 function buildPreview() {
   if (mode === "2d") return buildPreview2D();
   const importMap = buildImportMap();
-  const style = "<style>" + fs["style.css"] + "<\/style>";
+  const style = "<style>" + (fs["style.css"] || "") + "<\/style>";
   const bridge = "<script>(" + studioBridge.toString() + ")();<\/script>";
-  const userModule = '<script type="module">' + moduleSource(fs["game.js"]) + "<\/script>";
+  const userModule = '<script type="module">' + (moduleSource(fs["game.js"] || "")) + "<\/script>";
 
-  let html = fs["index.html"];
+  let html = fs["index.html"] || "<!DOCTYPE html><html><head></head><body></body></html>";
   const head = importMap + style + bridge;
   // Function replacements so `$` in user code is never treated as a replacement pattern
   html = /<\/head>/i.test(html) ? html.replace(/<\/head>/i, () => head + "</head>") : head + html;
@@ -1181,6 +1417,7 @@ function studioBridge2D() {
     const z = St.camera.zoom, s = o.scale || 1;
     ctx.beginPath();
     if (o.type === "circle") ctx.arc(0, 0, o.size.r * s * z, 0, Math.PI * 2);
+    else if (o.type === "tri") { const w = o.size.w * s * z / 2, h = o.size.h * s * z / 2; ctx.moveTo(0, h); ctx.lineTo(-w, -h); ctx.lineTo(w, -h); ctx.closePath(); }
     else ctx.rect(-o.size.w * s * z / 2, -o.size.h * s * z / 2, o.size.w * s * z, o.size.h * s * z);
   }
   function draw() {
@@ -1281,6 +1518,7 @@ function studioBridge2D() {
   window.addEventListener("keyup", e => { St.keys[e.code] = false; });
 
   let prev = performance.now();
+  let fpsN = 0, fpsT = performance.now();
   function frame(now) {
     const dt = Math.min((now - prev) / 1000, 0.05);
     prev = now;
@@ -1288,6 +1526,8 @@ function studioBridge2D() {
       try { St.onUpdate(dt, St.keys, St); }
       catch (err) { send({ type: "error", message: String(err) }); St.onUpdate = null; }
     }
+    fpsN++;
+    if (now - fpsT >= 1000) { send({ type: "fps", value: fpsN }); fpsN = 0; fpsT = now; }
     if (ctx) draw();
     requestAnimationFrame(frame);
   }
@@ -1305,10 +1545,10 @@ function studioBridge2D() {
 }
 
 function buildPreview2D() {
-  const style = "<style>" + fs["style.css"] + "<\/style>";
+  const style = "<style>" + (fs["style.css"] || "") + "<\/style>";
   const bridge = "<script>(" + studioBridge2D.toString() + ")();<\/script>";
-  const userScript = '<script type="module">' + moduleSource(fs["game2d.js"]) + "<\/script>";
-  let html = fs["index.html"];
+  const userScript = '<script type="module">' + (moduleSource(fs["game2d.js"] || "")) + "<\/script>";
+  let html = fs["index.html"] || "<!DOCTYPE html><html><head></head><body></body></html>";
   const head = buildImportMap() + style + bridge;
   html = /<\/head>/i.test(html) ? html.replace(/<\/head>/i, () => head + "</head>") : head + html;
   html = /<\/body>/i.test(html) ? html.replace(/<\/body>/i, () => userScript + "</body>") : html + userScript;
@@ -1363,6 +1603,19 @@ window.addEventListener("message", e => {
   if (e.source !== $("preview").contentWindow) return;
   const m = e.data || {};
   if (m.type === "tree") onTree(m);
+  else if (m.type === "fps") $("fps").textContent = m.value + " fps";
+  else if (m.type === "dragged") {
+    const n = findNode(sceneTree, m.uuid);
+    if (!n) return;
+    const [fx, fz] = m.from, [tx, tz] = m.to;
+    undoStack.undo.push({ list: [
+      { name: n.name, key: "position.x", prev: fx, next: tx },
+      { name: n.name, key: "position.z", prev: fz, next: tz }
+    ] });
+    undoStack.redo = [];
+    setValue(n.name, "position.x", tx);
+    setValue(n.name, "position.z", tz);
+  }
   else if (m.type === "log") log(m.message, "info");
   else if (m.type === "error") log(m.message, "error");
 });
@@ -1460,6 +1713,7 @@ function renderInspector() {
     box.innerHTML = "";
     inputs = {};
     box.append(el("div", "hint", "Select an object in the Scene view, or click one in the viewport, to edit its transform and material."));
+    if (mode === "3d") box.append(envCard());
     return;
   }
   if (!box.dataset.uuid || box.dataset.uuid !== node.uuid) buildInspector(node);
@@ -1617,6 +1871,8 @@ function commands() {
     { label: "Show Scene", run: () => setView("scene") },
     { label: "Clear Output", run: () => { $("output").innerHTML = ""; } },
     { label: "Export Project", run: exportProject },
+    { label: "Export Playable HTML", run: exportPlayable },
+    { label: "Delete All Files", run: deleteAllFiles },
     { label: "Reset Project", run: resetProject },
     ...Object.keys(fs).sort().map(n => ({ label: "Open File: " + n, run: () => openFile(n) }))
   ];
@@ -1677,6 +1933,7 @@ $("btnRun").onclick = runProject;
 $("btnStop").onclick = stopProject;
 $("btnPalette").onclick = openPalette;
 $("btnExport").onclick = exportProject;
+$("btnFull").onclick = () => $("preview").requestFullscreen?.();
 document.querySelectorAll("#modeSeg button").forEach(b => b.onclick = () => setMode(b.dataset.mode));
 
 $("wRun").onclick = runProject;
@@ -1876,6 +2133,102 @@ export function makeEnemy(Studio, { x = 0, y = 0 } = {}) {
 export function makeCrate(Studio, { x = 0, y = 0, rotation = 0 } = {}) {
   return Studio.add({ name: 'Crate', type: 'rect', position: { x, y }, rotation: { y: rotation }, size: { w: 1.2, h: 1.2 }, material: { color: '#c08457' } });
 }
+` },
+  { id: "crystal", name: "Crystal", kind: "3d", fn: "createCrystal", file: "assets/crystal.js",
+    desc: "Faceted glowing crystal.",
+    code: `import * as THREE from 'three';
+
+// Usage: scene.add(createCrystal({ x: 1, z: -2, color: 0x7fd6ff }));
+export function createCrystal({ x = 0, y = 0.9, z = 0, color = 0x7fd6ff } = {}) {
+  const mesh = new THREE.Mesh(
+    new THREE.OctahedronGeometry(0.7, 0),
+    new THREE.MeshStandardMaterial({ color, roughness: 0.15, metalness: 0.2, flatShading: true, transparent: true, opacity: 0.9 })
+  );
+  mesh.scale.y = 1.6;
+  mesh.name = 'Crystal';
+  mesh.position.set(x, y, z);
+  mesh.castShadow = true;
+  return mesh;
+}
+` },
+  { id: "rock", name: "Rock", kind: "3d", fn: "createRock", file: "assets/rock.js",
+    desc: "Low-poly boulder.",
+    code: `import * as THREE from 'three';
+
+// Usage: scene.add(createRock({ x: -3, z: 2, size: 0.8 }));
+export function createRock({ x = 0, y = 0.4, z = 0, size = 0.8, color = 0x6b6f76 } = {}) {
+  const mesh = new THREE.Mesh(
+    new THREE.IcosahedronGeometry(size, 0),
+    new THREE.MeshStandardMaterial({ color, roughness: 0.95, flatShading: true })
+  );
+  mesh.scale.set(1, 0.7, 1.2);
+  mesh.name = 'Rock';
+  mesh.position.set(x, y, z);
+  mesh.castShadow = mesh.receiveShadow = true;
+  return mesh;
+}
+` },
+  { id: "house", name: "House", kind: "3d", fn: "createHouse", file: "assets/house.js",
+    desc: "Small low-poly house with a roof.",
+    code: `import * as THREE from 'three';
+
+// Usage: scene.add(createHouse({ x: 4, z: 3 }));
+export function createHouse({ x = 0, z = 0 } = {}) {
+  const house = new THREE.Group();
+  house.name = 'House';
+  const walls = new THREE.Mesh(
+    new THREE.BoxGeometry(1.4, 1.0, 1.4),
+    new THREE.MeshStandardMaterial({ color: 0xe8d7b5, roughness: 0.8, flatShading: true })
+  );
+  walls.position.y = 0.5;
+  const roof = new THREE.Mesh(
+    new THREE.ConeGeometry(1.1, 0.8, 4),
+    new THREE.MeshStandardMaterial({ color: 0xa33a3a, roughness: 0.7, flatShading: true })
+  );
+  roof.position.y = 1.4;
+  roof.rotation.y = Math.PI / 4;
+  walls.castShadow = roof.castShadow = true;
+  house.add(walls, roof);
+  house.position.set(x, 0, z);
+  return house;
+}
+` },
+  { id: "pickup", name: "Pickup", kind: "3d", fn: "createPickup", file: "assets/pickup.js",
+    desc: "Spinning gold ring to collect. Rotate it in your game loop.",
+    code: `import * as THREE from 'three';
+
+// Usage in your loop: pickup.rotation.y += dt * 2;
+export function createPickup({ x = 0, y = 1, z = 0, color = 0xf2c14e } = {}) {
+  const mesh = new THREE.Mesh(
+    new THREE.TorusGeometry(0.35, 0.12, 6, 12),
+    new THREE.MeshStandardMaterial({ color, roughness: 0.3, metalness: 0.8, flatShading: true })
+  );
+  mesh.name = 'Pickup';
+  mesh.position.set(x, y, z);
+  mesh.castShadow = true;
+  return mesh;
+}
+` },
+  { id: "spike", name: "Spike", kind: "2d", fn: "makeSpike", file: "assets/spike.js",
+    desc: "Red triangle hazard.",
+    code: `// Usage in game2d.js: makeSpike(Studio, { x: 2, y: -2 });
+export function makeSpike(Studio, { x = 0, y = 0 } = {}) {
+  return Studio.add({ name: 'Spike', type: 'tri', position: { x, y }, size: { w: 0.8, h: 0.9 }, material: { color: '#e06c75' } });
+}
+` },
+  { id: "ladder", name: "Ladder", kind: "2d", fn: "makeLadder", file: "assets/ladder.js",
+    desc: "Tall thin ladder shape.",
+    code: `// Usage in game2d.js: makeLadder(Studio, { x: -2, y: 0 });
+export function makeLadder(Studio, { x = 0, y = 0 } = {}) {
+  return Studio.add({ name: 'Ladder', type: 'rect', position: { x, y }, size: { w: 0.5, h: 3 }, material: { color: '#a77b4f' } });
+}
+` },
+  { id: "heart", name: "Heart", kind: "2d", fn: "makeHeart", file: "assets/heart.js",
+    desc: "Round red heart pickup.",
+    code: `// Usage in game2d.js: makeHeart(Studio, { x: 1, y: 2 });
+export function makeHeart(Studio, { x = 0, y = 0 } = {}) {
+  return Studio.add({ name: 'Heart', type: 'circle', position: { x, y }, size: { r: 0.35 }, material: { color: '#ff5a7a' } });
+}
 ` }
 ];
 
@@ -1887,13 +2240,73 @@ const ASSET_PREVIEW = {
   coin: '<svg viewBox="0 0 120 84"><circle cx="60" cy="42" r="26" fill="#e5c07b"/><circle cx="60" cy="42" r="17" fill="none" stroke="#b58c3f" stroke-width="3"/></svg>',
   platform: '<svg viewBox="0 0 120 84"><rect x="20" y="40" width="80" height="12" rx="3" fill="#5b6b7a"/><rect x="20" y="52" width="80" height="4" fill="#2e3a46"/></svg>',
   enemy: '<svg viewBox="0 0 120 84"><circle cx="60" cy="42" r="22" fill="#e06c75"/><circle cx="52" cy="38" r="4" fill="#fff"/><circle cx="68" cy="38" r="4" fill="#fff"/><circle cx="52" cy="38" r="1.8" fill="#222"/><circle cx="68" cy="38" r="1.8" fill="#222"/></svg>',
+  crystal: '<svg viewBox="0 0 120 84"><ellipse cx="60" cy="76" rx="20" ry="3" fill="#000" opacity=".35"/><polygon points="60,8 80,34 60,78 40,34" fill="#7fd6ff"/><polygon points="60,8 60,78 40,34" fill="#4aa8d8"/></svg>',
+  rock: '<svg viewBox="0 0 120 84"><ellipse cx="60" cy="74" rx="28" ry="4" fill="#000" opacity=".35"/><polygon points="34,70 42,44 62,30 84,40 90,66 60,76" fill="#6b6f76"/><polygon points="42,44 62,30 60,50" fill="#858a92"/></svg>',
+  house: '<svg viewBox="0 0 120 84"><ellipse cx="60" cy="78" rx="30" ry="3" fill="#000" opacity=".35"/><rect x="36" y="42" width="48" height="34" fill="#e8d7b5"/><polygon points="30,44 60,18 90,44" fill="#a33a3a"/><rect x="54" y="58" width="12" height="18" fill="#6b4a2b"/></svg>',
+  pickup: '<svg viewBox="0 0 120 84"><ellipse cx="60" cy="50" rx="30" ry="24" fill="none" stroke="#f2c14e" stroke-width="10"/></svg>',
+  spike: '<svg viewBox="0 0 120 84"><polygon points="60,18 84,66 36,66" fill="#e06c75"/></svg>',
+  ladder: '<svg viewBox="0 0 120 84"><rect x="48" y="12" width="6" height="62" fill="#a77b4f"/><rect x="66" y="12" width="6" height="62" fill="#a77b4f"/><path d="M48 26h24M48 40h24M48 54h24M48 68h24" stroke="#a77b4f" stroke-width="4"/></svg>',
+  heart: '<svg viewBox="0 0 120 84"><path d="M60 70 C30 50 26 34 38 26 C48 20 56 26 60 34 C64 26 72 20 82 26 C94 34 90 50 60 70Z" fill="#ff5a7a"/></svg>',
   crate: '<svg viewBox="0 0 120 84"><g transform="rotate(12 60 42)"><rect x="38" y="20" width="44" height="44" rx="2" fill="#c08457"/><path d="M38 20l44 44M82 20L38 64" stroke="#8a5a34" stroke-width="2"/></g></svg>'
 };
+/* ===== Christmas badge generator (Asset Store) ===== */
+const XMAS_ITEMS = [
+  { name: "Tree", svg: '<polygon points="70,30 96,66 84,66 106,96 34,96 56,66 44,66" fill="#2f7d4a"/><rect x="63" y="96" width="14" height="16" fill="#6b4a2b"/><polygon points="70,20 75,30 86,30 77,37 80,48 70,41 60,48 63,37 54,30 65,30" fill="#ffd166"/>' },
+  { name: "Star", svg: '<polygon points="70,18 84,54 122,54 92,76 104,112 70,90 36,112 48,76 18,54 56,54" fill="#ffd166" stroke="#e0a526" stroke-width="3" stroke-linejoin="round"/>' },
+  { name: "Bell", svg: '<path d="M70 24c-16 0-26 12-26 30v24l-10 12h72l-10-12V54c0-18-10-30-26-30z" fill="#ffd166"/><circle cx="70" cy="104" r="7" fill="#c98a1c"/>' },
+  { name: "Snowflake", svg: '<g stroke="#bfe6ff" stroke-width="5" stroke-linecap="round" fill="none"><path d="M70 18v104M26 44l88 52M114 44l-88 52"/><path d="M60 26l10 10 10-10M60 114l10-10 10 10"/></g>' },
+  { name: "Present", svg: '<rect x="30" y="54" width="80" height="60" rx="4" fill="#c8323c"/><rect x="30" y="42" width="80" height="16" rx="4" fill="#e8e8e8"/><rect x="63" y="42" width="14" height="72" fill="#f2c14e"/>' },
+  { name: "Candy cane", svg: '<path d="M54 114V56a16 16 0 0 1 32 0v8" fill="none" stroke="#ffffff" stroke-width="16"/><path d="M54 114V56a16 16 0 0 1 32 0v8" fill="none" stroke="#ff2e2e" stroke-width="16" stroke-dasharray="10 10"/>' },
+  { name: "Ornament", svg: '<rect x="62" y="16" width="16" height="10" rx="2" fill="#f2c14e"/><circle cx="70" cy="74" r="40" fill="#c8323c"/><ellipse cx="56" cy="58" rx="9" ry="13" fill="#ffffff" opacity=".35"/>' },
+  { name: "Wreath", svg: '<circle cx="70" cy="70" r="46" fill="none" stroke="#2f7d4a" stroke-width="14" stroke-dasharray="6 4"/><circle cx="70" cy="116" r="8" fill="#c8323c"/><circle cx="60" cy="108" r="6" fill="#c8323c"/>' },
+  { name: "Stocking", svg: '<path d="M52 22h36v68c0 18 22 22 22 38 0 10-8 14-18 14H52c-8 0-14-6-14-14 0-18 14-26 14-40z" fill="#c8323c"/><rect x="52" y="22" width="36" height="16" rx="3" fill="#ffffff"/>' },
+  { name: "Mitten", svg: '<path d="M46 116V72c-14-6-18-22-14-34 4-12 20-14 26-6l4 8V28c0-12 18-12 18 0v32l6-14c4-8 20-6 20 8v30c0 22-10 32-30 32z" fill="#1f6b3c"/>' },
+  { name: "Gingerbread", svg: '<rect x="34" y="30" width="72" height="84" rx="22" fill="#b5713a"/><circle cx="58" cy="64" r="4" fill="#2a1a10"/><circle cx="82" cy="64" r="4" fill="#2a1a10"/><path d="M56 82q14 12 28 0" stroke="#2a1a10" stroke-width="4" fill="none" stroke-linecap="round"/>' },
+  { name: "Candle", svg: '<rect x="56" y="54" width="28" height="62" rx="4" fill="#f5f0e6"/><path d="M70 22c-8 12-8 18 0 26 8-8 8-14 0-26z" fill="#ffb13b"/><path d="M70 36c-3 5-3 9 0 12 3-3 3-7 0-12z" fill="#fff3b0"/>' }
+];
+// Same character always gets the same item; Shuffle picks at random
+function itemIndexFor(ch) { return ch.charCodeAt(0) % XMAS_ITEMS.length; }
+function badgeSVG(item) {
+  return '<svg class="badge-svg" viewBox="0 0 140 140" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Christmas ' + item.name + '">' +
+    '<rect x="6" y="6" width="128" height="128" rx="30" fill="#0f2a1b" stroke="#f2c14e" stroke-width="3"/>' +
+    '<g>' + item.svg + '</g>' +
+    '<text x="70" y="130" text-anchor="middle" class="xm-char"><tspan class="xm-glyph"></tspan></text></svg>';
+}
+function badgeCard() {
+  const card = el("div", "acard badge-card");
+  card.innerHTML = '<div class="arow"><span class="kind kind-2d">XMAS</span><b>Christmas Character</b></div>' +
+    '<div class="adesc">Type any letter, number or symbol. Each one turns into a Christmas item.</div>' +
+    '<div class="badge-preview"></div><div class="badge-label"></div>' +
+    '<div class="abtns"><input class="badge-input" maxlength="2" value="a" aria-label="Character">' +
+    '<button class="btn" type="button" data-act="shuffle">Shuffle</button>' +
+    '<button class="btn primary" type="button" data-act="copy">Copy SVG</button></div>';
+  const input = card.querySelector(".badge-input");
+  const preview = card.querySelector(".badge-preview");
+  const label = card.querySelector(".badge-label");
+  let idx = itemIndexFor("a");
+  const draw = () => {
+    const ch = input.value.slice(-1) || " ";
+    const item = XMAS_ITEMS[idx];
+    preview.innerHTML = badgeSVG(item);
+    // textContent keeps <, >, & and other symbols safe
+    preview.querySelector(".xm-glyph").textContent = ch;
+    label.textContent = ch + "  →  " + item.name;
+  };
+  input.addEventListener("input", () => { idx = itemIndexFor(input.value.slice(-1) || " "); draw(); });
+  card.querySelector('[data-act="shuffle"]').onclick = () => { idx = Math.floor(Math.random() * XMAS_ITEMS.length); draw(); };
+  card.querySelector('[data-act="copy"]').onclick = () => {
+    const svg = preview.querySelector("svg").outerHTML;
+    navigator.clipboard?.writeText(svg).then(() => toast("Christmas SVG copied", "ok"), () => toast("Clipboard unavailable", "warn"));
+  };
+  draw();
+  return card;
+}
+
 function renderAssets() {
   if (view !== "assets") return;
   const body = $("sideBody");
   body.innerHTML = "";
-  body.append(el("div", "tree-head", "BUILT-IN ASSETS"));
+  body.append(templatesCard(), el("div", "tree-head", "CHRISTMAS"), badgeCard(), el("div", "tree-head", "BUILT-IN ASSETS"));
   ASSETS.forEach(a => {
     const card = el("div", "acard");
     const top = el("div", "arow");
@@ -1927,6 +2340,7 @@ function insertAsset(a) {
   const wantMode = a.kind === "3d" ? "3d" : "2d";
   if (mode !== wantMode) setMode(wantMode);
   const target = wantMode === "3d" ? "game.js" : "game2d.js";
+  if (!(target in fs)) { toast("Create " + target + " first to insert code", "warn"); return; }
   openFile(target);
   const model = editor.getModel();
   const end = model.getFullModelRange().getEndPosition();
@@ -1947,6 +2361,274 @@ function insertAsset(a) {
   toast(a.name + " inserted into " + target, "ok");
 }
 
+/* ===== Explorer search, rename, export ===== */
+let explorerQuery = "";
+$("exSearch").addEventListener("input", e => { explorerQuery = e.target.value.trim().toLowerCase(); renderExplorer(); });
+function searchRow(p) {
+  const r = el("div", "row" + (p === active ? " sel" : ""));
+  r.style.paddingLeft = "14px";
+  r.append(fileIcon(p), el("span", "grow", p));
+  r.onclick = () => openFile(p);
+  return r;
+}
+function renameFile(oldName) {
+  const nn = (prompt("Rename to:", oldName) || "").trim();
+  if (!nn || nn === oldName) return;
+  if (/\\|^\/|\/$|\/\/|\.\./.test(nn) || nn in fs) return toast("Invalid or existing name", "warn");
+  fs[nn] = fs[oldName]; saved[nn] = saved[oldName];
+  delete fs[oldName]; delete saved[oldName];
+  if (models[oldName]) { models[oldName].dispose(); delete models[oldName]; }
+  open = open.map(x => (x === oldName ? nn : x));
+  if (active === oldName) { active = nn; if (typeof monaco !== "undefined") editor.setModel(modelFor(nn)); }
+  renderTabs(); renderExplorer(); writeStorage();
+  toast("Renamed to " + nn, "ok");
+}
+function exportPlayable() {
+  const url = URL.createObjectURL(new Blob([buildPreview()], { type: "text/html" }));
+  const a = el("a");
+  a.href = url; a.download = "game.html"; a.click();
+  setTimeout(() => URL.revokeObjectURL(url), 1000);
+  toast("Exported game.html", "ok");
+}
+
+/* ===== Game templates ===== */
+const TEMPLATES = [
+  { id: "platform", name: "2D Platformer", mode: "2d", file: "game2d.js", code: `// 2D platformer. A / D or arrows to move, W / Space to jump. Collect the coin.
+const player = Studio.add({ name: "Hero", type: "rect", position: { x: -6, y: 1 }, size: { w: 0.8, h: 0.8 }, material: { color: "#3daa6d" } });
+Studio.add({ name: "Ground", type: "rect", position: { x: 0, y: -3 }, size: { w: 30, h: 1 }, material: { color: "#5b6b7a" } });
+Studio.add({ name: "Platform", type: "rect", position: { x: -2, y: 0 }, size: { w: 4, h: 0.4 }, material: { color: "#5b6b7a" } });
+Studio.add({ name: "Platform", type: "rect", position: { x: 4, y: 2 }, size: { w: 3, h: 0.4 }, material: { color: "#5b6b7a" } });
+const coin = Studio.add({ name: "Coin", type: "circle", position: { x: 4, y: 3 }, size: { r: 0.3 }, material: { color: "#e5c07b" } });
+const GRAVITY = -18, JUMP = 8, SPEED = 5;
+let vy = 0, grounded = false;
+Studio.onUpdate = (dt, k) => {
+  const dir = (k.KeyD || k.ArrowRight ? 1 : 0) - (k.KeyA || k.ArrowLeft ? 1 : 0);
+  player.position.x += dir * SPEED * dt;
+  if ((k.KeyW || k.ArrowUp || k.Space) && grounded) { vy = JUMP; grounded = false; }
+  vy += GRAVITY * dt;
+  player.position.y += vy * dt;
+  grounded = false;
+  for (const p of Studio.objects) {
+    if (p === player || p === coin || p.type !== "rect" || !p.visible) continue;
+    const hw = p.size.w / 2 + player.size.w / 2, hh = p.size.h / 2 + player.size.h / 2;
+    const dx = player.position.x - p.position.x, dy = player.position.y - p.position.y;
+    if (Math.abs(dx) < hw && dy >= 0 && dy < hh + 0.05 && vy <= 0) {
+      player.position.y = p.position.y + hh; vy = 0; grounded = true;
+    }
+  }
+  if (coin.visible && Math.hypot(player.position.x - coin.position.x, player.position.y - coin.position.y) < 0.7) {
+    coin.visible = false;
+    console.log("Coin collected!");
+  }
+  if (player.position.y < -8) { player.position.x = -6; player.position.y = 1; vy = 0; }
+};
+` },
+  { id: "shooter", name: "2D Shooter", mode: "2d", file: "game2d.js", code: `// 2D shooter. A / D to move, Space to shoot.
+const ship = Studio.add({ name: "Ship", type: "rect", position: { x: 0, y: -3 }, size: { w: 1, h: 0.6 }, material: { color: "#4a9de0" } });
+const bullets = [], enemies = [];
+let cooldown = 0, spawnTimer = 0;
+Studio.onUpdate = (dt, k) => {
+  const dir = (k.KeyD || k.ArrowRight ? 1 : 0) - (k.KeyA || k.ArrowLeft ? 1 : 0);
+  ship.position.x = Math.max(-7, Math.min(7, ship.position.x + dir * 6 * dt));
+  cooldown -= dt;
+  if (k.Space && cooldown <= 0) {
+    cooldown = 0.25;
+    bullets.push(Studio.add({ name: "Bullet", type: "rect", position: { x: ship.position.x, y: ship.position.y + 0.5 }, size: { w: 0.12, h: 0.4 }, material: { color: "#ffd166" } }));
+  }
+  spawnTimer -= dt;
+  if (spawnTimer <= 0) {
+    spawnTimer = 0.8;
+    enemies.push(Studio.add({ name: "Enemy", type: "circle", position: { x: Math.random() * 12 - 6, y: 5 }, size: { r: 0.4 }, material: { color: "#e06c75" } }));
+  }
+  for (const b of bullets) b.position.y += 8 * dt;
+  for (const e of enemies) e.position.y -= 2 * dt;
+  for (const e of enemies) for (const b of bullets) {
+    if (e.visible && b.visible && Math.abs(e.position.x - b.position.x) < 0.5 && Math.abs(e.position.y - b.position.y) < 0.6) {
+      e.visible = false; b.visible = false;
+    }
+  }
+  for (const b of bullets) if (b.position.y > 6) b.visible = false;
+  for (const e of enemies) if (e.position.y < -6) e.visible = false;
+};
+console.log("Shooter: A / D to move, Space to shoot.");
+` },
+  { id: "puzzle", name: "2D Light Puzzle", mode: "2d", file: "game2d.js", code: `// Light puzzle. Arrows or WASD move the cursor. Space toggles a tile and its neighbours. Light them all.
+const N = 5, SIZE = 1.1, ON = "#ffd166", OFF = "#2a3644";
+const tiles = [];
+for (let r = 0; r < N; r++) for (let c = 0; c < N; c++) {
+  tiles.push(Studio.add({
+    name: "Tile " + (r * N + c + 1), type: "rect",
+    position: { x: (c - 2) * SIZE, y: (2 - r) * SIZE }, size: { w: 1, h: 1 },
+    material: { color: OFF }
+  }));
+}
+const cursor = Studio.add({ name: "Cursor", type: "circle", position: { x: -2 * SIZE, y: 2 * SIZE }, size: { r: 0.12 }, material: { color: "#ffffff" } });
+let cr = 0, cc = 0, held = {};
+const idx = (r, c) => r * N + c;
+const toggle = (r, c) => {
+  if (r < 0 || c < 0 || r >= N || c >= N) return;
+  const t = tiles[idx(r, c)];
+  t.material.color = t.material.color === ON ? OFF : ON;
+};
+Studio.onUpdate = (dt, k) => {
+  const pressed = code => k[code] && !held[code];
+  if (pressed("ArrowLeft") || pressed("KeyA")) cc = Math.max(0, cc - 1);
+  if (pressed("ArrowRight") || pressed("KeyD")) cc = Math.min(N - 1, cc + 1);
+  if (pressed("ArrowUp") || pressed("KeyW")) cr = Math.max(0, cr - 1);
+  if (pressed("ArrowDown") || pressed("KeyS")) cr = Math.min(N - 1, cr + 1);
+  if (pressed("Space")) {
+    toggle(cr, cc); toggle(cr - 1, cc); toggle(cr + 1, cc); toggle(cr, cc - 1); toggle(cr, cc + 1);
+    if (tiles.every(t => t.material.color === ON)) console.log("Solved!");
+  }
+  cursor.position.x = (cc - 2) * SIZE;
+  cursor.position.y = (2 - cr) * SIZE;
+  held = { ...k };
+};
+console.log("Puzzle: move with arrows, Space to toggle.");
+` },
+  { id: "runner", name: "3D Runner", mode: "3d", file: "game.js", code: `// 3D runner. A / D or Left / Right to change lanes. Press R to restart.
+import * as THREE from 'three';
+
+const container = document.getElementById('game');
+const scene = new THREE.Scene();
+scene.background = new THREE.Color(0x0d1117);
+scene.fog = new THREE.Fog(0x0d1117, 14, 42);
+
+const camera = new THREE.PerspectiveCamera(60, innerWidth / innerHeight, 0.1, 100);
+camera.position.set(0, 3, 6);
+
+const renderer = new THREE.WebGLRenderer({ antialias: true });
+renderer.setPixelRatio(Math.min(devicePixelRatio, 2));
+renderer.setSize(innerWidth, innerHeight);
+renderer.shadowMap.enabled = true;
+container.appendChild(renderer.domElement);
+
+scene.add(new THREE.HemisphereLight(0xbfd6ff, 0x222230, 0.8));
+const sun = new THREE.DirectionalLight(0xffffff, 1.6);
+sun.name = 'Sun';
+sun.position.set(4, 8, 4);
+sun.castShadow = true;
+scene.add(sun);
+
+const road = new THREE.Mesh(new THREE.PlaneGeometry(6, 200), new THREE.MeshStandardMaterial({ color: 0x1d2633, roughness: 0.9 }));
+road.name = 'Road';
+road.rotation.x = -Math.PI / 2;
+road.position.z = -80;
+road.receiveShadow = true;
+scene.add(road);
+
+const player = new THREE.Mesh(new THREE.BoxGeometry(0.8, 0.8, 0.8), new THREE.MeshStandardMaterial({ color: 0x3daa6d }));
+player.name = 'Runner';
+player.position.set(0, 0.4, 0);
+player.castShadow = true;
+scene.add(player);
+
+const LANES = [-1.6, 0, 1.6];
+let lane = 1, speed = 8, score = 0, over = false, spawnTimer = 0;
+const obstacles = [];
+
+addEventListener('keydown', e => {
+  if (e.code === 'KeyA' || e.code === 'ArrowLeft') lane = Math.max(0, lane - 1);
+  if (e.code === 'KeyD' || e.code === 'ArrowRight') lane = Math.min(2, lane + 1);
+  if (e.code === 'KeyR' && over) restart();
+});
+
+function spawn() {
+  const m = new THREE.Mesh(new THREE.BoxGeometry(1, 1, 1), new THREE.MeshStandardMaterial({ color: 0xc8323c }));
+  m.name = 'Block';
+  m.position.set(LANES[Math.floor(Math.random() * 3)], 0.5, -60);
+  m.castShadow = true;
+  scene.add(m);
+  obstacles.push(m);
+}
+
+function restart() {
+  for (const o of obstacles) scene.remove(o);
+  obstacles.length = 0;
+  lane = 1; speed = 8; score = 0; over = false;
+}
+
+const clock = new THREE.Clock();
+renderer.setAnimationLoop(() => {
+  const dt = Math.min(clock.getDelta(), 0.05);
+  if (!over) {
+    speed += dt * 0.1;
+    score += dt * speed;
+    spawnTimer -= dt;
+    if (spawnTimer <= 0) { spawn(); spawnTimer = 0.7 + Math.random() * 0.5; }
+    for (const o of obstacles) {
+      o.position.z += speed * dt;
+      if (Math.abs(o.position.z) < 0.7 && Math.abs(o.position.x - LANES[lane]) < 0.7 && o.position.y < 1) {
+        over = true;
+        console.log('Game over. Score ' + Math.floor(score) + '. Press R to restart.');
+      }
+    }
+    for (let i = obstacles.length - 1; i >= 0; i--) {
+      if (obstacles[i].position.z > 8) { scene.remove(obstacles[i]); obstacles.splice(i, 1); }
+    }
+  }
+  player.position.x += (LANES[lane] - player.position.x) * Math.min(1, dt * 12);
+  camera.position.x += (player.position.x * 0.5 - camera.position.x) * Math.min(1, dt * 4);
+  camera.lookAt(player.position.x * 0.5, 0.5, -2);
+  renderer.render(scene, camera);
+});
+
+addEventListener('resize', () => {
+  camera.aspect = innerWidth / innerHeight;
+  camera.updateProjectionMatrix();
+  renderer.setSize(innerWidth, innerHeight);
+});
+
+window.Studio?.register({ THREE, scene, camera });
+console.log('Runner: A / D to change lanes.');
+` }
+];
+function applyTemplate(t) {
+  if (!confirm("Replace the current project with the " + t.name + " template?")) return;
+  for (const n in models) { models[n].dispose(); delete models[n]; }
+  fs = { "index.html": fs["index.html"] || STARTER["index.html"], "style.css": fs["style.css"] || STARTER["style.css"], [t.file]: t.code };
+  saved = { ...fs };
+  dirs = new Set(); overrides = {}; collapsed.clear();
+  open = []; active = null;
+  mode = t.mode; syncModeUI();
+  writeStorage();
+  openFile(t.file);
+  renderExplorer(); renderAssets();
+  runProject();
+  toast("Loaded " + t.name, "ok");
+}
+function templatesCard() {
+  const card = el("div", "acard");
+  card.append(el("div", "arow", ""), el("div", "adesc", "Start from a ready-made game. This replaces the current project."));
+  card.querySelector(".arow").innerHTML = '<span class="kind kind-3d">START</span><b>Game Templates</b>';
+  const btns = el("div", "abtns");
+  TEMPLATES.forEach(t => {
+    const b = el("button", "btn", t.name);
+    b.onclick = () => applyTemplate(t);
+    btns.append(b);
+  });
+  card.append(btns);
+  return card;
+}
+
+/* ===== Scene settings (sky and fog) ===== */
+let skyColour = "#0d1117", fogNear = 22, fogFar = 60;
+function envCard() {
+  const card = el("div", "igroup");
+  card.append(el("div", "ghead", "Scene settings"));
+  const sky = el("input"); sky.type = "color"; sky.value = skyColour;
+  const near = el("input"); near.type = "range"; near.min = 0; near.max = 60; near.value = fogNear;
+  const far = el("input"); far.type = "range"; far.min = 5; far.max = 120; far.value = fogFar;
+  const push = () => {
+    skyColour = sky.value; fogNear = +near.value; fogFar = Math.max(+far.value, fogNear + 1);
+    sendToPreview({ type: "env", background: skyColour, fogNear, fogFar });
+  };
+  sky.oninput = push; near.oninput = push; far.oninput = push;
+  const row = (label, input) => { const r = el("label", "prow"); r.append(el("span", "", label), input); return r; };
+  card.append(row("Sky colour", sky), row("Fog start", near), row("Fog end", far));
+  return card;
+}
+
 /* ===== Scene tools: undo/redo, duplicate, delete, grid snap ===== */
 let snapOn = false, snapStep = 0.5;
 const undoStack = { undo: [], redo: [] };
@@ -1962,17 +2644,18 @@ function setValue(name, key, value) {
   (overrides[name] ||= {})[key] = value;
   writeStorage();
 }
+const changesOf = h => h.list || [h];
 function undo() {
   const h = undoStack.undo.pop();
   if (!h) return toast("Nothing to undo", "info");
   undoStack.redo.push(h);
-  setValue(h.name, h.key, h.prev);
+  for (const c of changesOf(h)) setValue(c.name, c.key, c.prev);
 }
 function redo() {
   const h = undoStack.redo.pop();
   if (!h) return toast("Nothing to redo", "info");
   undoStack.undo.push(h);
-  setValue(h.name, h.key, h.next);
+  for (const c of changesOf(h)) setValue(c.name, c.key, c.next);
 }
 function duplicateSelected() {
   const n = currentNode();
@@ -1988,8 +2671,22 @@ function deleteSelected() {
   selectedUuid = null;
   renderScene(); renderInspector();
 }
+function deleteAllFiles() {
+  if (!Object.keys(fs).length && !dirs.size) return toast("The project is already empty", "info");
+  if (!confirm("Delete every file and folder in this project? This can't be undone.")) return;
+  for (const n in models) { models[n].dispose(); delete models[n]; }
+  fs = {}; saved = {}; dirs = new Set(); collapsed.clear();
+  open = []; active = null;
+  editor.setModel(null);
+  writeStorage();
+  sceneTree = null; selectedUuid = null;
+  renderTabs(); renderExplorer(); renderScene(); renderInspector();
+  runProject();
+  toast("All files deleted. Add a file or folder to start.", "warn");
+}
 function toggleSnap() {
   snapOn = !snapOn;
+  sendToPreview({ type: "snap", on: snapOn, step: snapStep });
   $("insp").dataset.uuid = "";
   renderInspector();
   toast("Grid snap " + (snapOn ? "on, " + snapStep + " units" : "off"), "info");
@@ -2028,6 +2725,27 @@ document.addEventListener("keydown", e => {
   else if (mod && k === "d") { e.preventDefault(); duplicateSelected(); }
   else if ((e.key === "Delete" || e.key === "Backspace") && selectedUuid) { e.preventDefault(); deleteSelected(); }
 });
+
+/* ===== Neon splash ===== */
+(function splash() {
+  const splashEl = $("splash");
+  const typed = [...splashEl.querySelectorAll(".neon-typed")];
+  const text = "CodeCo </>";
+  const hide = () => { splashEl.classList.add("hide"); setTimeout(() => splashEl.remove(), 700); };
+  splashEl.addEventListener("click", hide);
+  if (window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches) {
+    typed.forEach(t => t.textContent = text);
+    setTimeout(hide, 900);
+    return;
+  }
+  let i = 0;
+  const step = () => {
+    typed.forEach(t => t.textContent = text.slice(0, i));
+    if (i++ < text.length) setTimeout(step, 120);
+    else setTimeout(hide, 1000);
+  };
+  step();
+})();
 
 load();
 syncModeUI();
